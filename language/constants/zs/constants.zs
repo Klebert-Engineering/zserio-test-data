@@ -66,7 +66,7 @@ const string        STRING_CONSTANT = "Test \"Quated\" String";
 const string        JOINED_STRING_CONSTANT = "This is: " + STRING_CONSTANT;
 const string        UNICODE_ESC_STRING_CONSTANT = "Test string with unicode escape \u0019";
 const string        HEX_ESC_STRING_CONSTANT = "Test string with hexadecimal escape \x19";
-const string        OCTAL_ESC_STRING_CONSTANT = "Test string with octal escape \031";
+const string        OCTAL_ESC_STRING_CONSTANT = "Test string with octal escape \031 \0156 \0377";
 const string        StringPascalCaseConstant = "Different naming convention";
 
 // constant defined by another constant
