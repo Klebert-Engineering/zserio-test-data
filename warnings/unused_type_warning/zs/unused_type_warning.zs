@@ -91,3 +91,15 @@ sql_database BoolStructureDatabase
 {
     BoolStructureTable      boolStructureTable;
 };
+
+// Unused template (never instantiated). Its template parameter is used.
+struct UnusedTemplate<T>
+{
+    T   value;
+};
+
+// Unused template with an unused template parameter.
+struct UnusedTemplateWithUnusedParameter<T>
+{
+    Color   color;
+};
